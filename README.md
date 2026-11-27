@@ -21,18 +21,10 @@ Requirements
 • An Advanced Computer (required for color rendering and mouse click events; standard computers are not supported).
 • HTTP API enabled in the CC: Tweaked server configuration (enabled by default).
 
-Installation
+## Installation
 
-1. Place an Advanced Computer in your Minecraft world and open its terminal.
-2. Run the following command to download startup.lua directly from this repository:
-
-wget https://githubusercontent.com startup.lua
-
-
-5. Reboot the computer to launch MelonOS:
-
-reboot
-
+Go to Releases and choose any release, latest is recommended
+And follow the instructions there
 
 Usage
 
