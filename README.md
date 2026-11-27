@@ -24,7 +24,7 @@ Requirements
 ## Installation
 
 Go to Releases and choose any release, latest is recommended
-And follow the instructions there
+and follow the instructions there
 
 Usage
 
